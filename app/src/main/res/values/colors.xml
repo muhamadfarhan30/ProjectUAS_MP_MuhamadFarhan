@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#FF6C3CE1</color>
+    <color name="primary_dark">#FF5A2DC7</color>
+    <color name="primary_light">#FFE8DEFF</color>
+    <color name="primary_surface">#FFF5F0FF</color>
+
+    <color name="accent_light_purple">#FFD4C4F7</color>
+
+    <color name="income_green">#FF2ECC71</color>
+    <color name="income_green_bg">#FFE8F8F0</color>
+    <color name="expense_red">#FFE74C3C</color>
+    <color name="expense_red_bg">#FFFDE8E6</color>
+
+    <color name="text_primary">#FF1A1A2E</color>
+    <color name="text_secondary">#FF6B7280</color>
+    <color name="text_hint">#FF9CA3AF</color>
+    <color name="text_on_primary">#FFFFFFFF</color>
+
+    <color name="background">#FFF8F9FA</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="surface_divider">#FFE5E7EB</color>
+
+    <color name="bottom_nav_bg">#FFFFFFFF</color>
+    <color name="bottom_nav_active">#FF6C3CE1</color>
+    <color name="bottom_nav_inactive">#FF9CA3AF</color>
+
+    <color name="fab_bg">#FF6C3CE1</color>
+    <color name="fab_icon">#FFFFFFFF</color>
+
+    <color name="chart_makanan">#FFFF6B6B</color>
+    <color name="chart_transportasi">#FF4ECDC4</color>
+    <color name="chart_belanja">#FFFFE66D</color>
+    <color name="chart_tagihan">#FF95E1D3</color>
+    <color name="chart_kesehatan">#FFFF8A5C</color>
+    <color name="chart_pendidikan">#FF6C5CE7</color>
+    <color name="chart_hiburan">#FFFD79A8</color>
+    <color name="chart_lainnya">#FFDFE6E9</color>
+</resources>

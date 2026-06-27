@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cash Blow</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_voice">Suara</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <string name="greeting_format">Halo, %s!</string>
+    <string name="greeting_default">Halo!</string>
+    <string name="daily_summary_format">Hari ini Anda memiliki %d transaksi</string>
+    <string name="daily_summary_empty">Belum ada transaksi hari ini</string>
+    <string name="balance_label">Saldo</string>
+    <string name="income_label">Pemasukan</string>
+    <string name="expense_label">Pengeluaran</string>
+    <string name="scan_receipt">Scan Struk</string>
+    <string name="recent_transactions">Transaksi Terakhir</string>
+    <string name="see_all">Lihat Semua</string>
+
+    <string name="income_today">Pemasukan Hari Ini</string>
+    <string name="expense_today">Pengeluaran Hari Ini</string>
+    <string name="total_transactions">Jumlah Transaksi</string>
+    <string name="category_distribution">Distribusi Kategori</string>
+    <string name="monthly_comparison">Perbandingan Bulanan</string>
+
+    <string name="search_transaction">Cari transaksi…</string>
+    <string name="filter_today">Hari Ini</string>
+    <string name="filter_week">Minggu Ini</string>
+    <string name="filter_month">Bulan Ini</string>
+    <string name="filter_all">Semua</string>
+    <string name="no_transactions">Belum ada transaksi</string>
+    <string name="delete_confirm">Hapus transaksi ini?</string>
+
+    <string name="profile_name">Nama Pengguna</string>
+    <string name="tts_settings">Pengaturan Suara</string>
+    <string name="tts_speed">Kecepatan Suara</string>
+    <string name="tts_pitch">Tinggi Nada</string>
+    <string name="reminder_settings">Pengingat</string>
+    <string name="reminder_time">Jam Pengingat</string>
+    <string name="reminder_enabled">Pengingat Aktif</string>
+    <string name="help_title">Bantuan</string>
+    <string name="voice_commands_title">Info Aplikasi</string>
+
+    <string name="type_income">Pemasukan</string>
+    <string name="type_expense">Pengeluaran</string>
+
+    <string name="cat_makanan">Makanan</string>
+    <string name="cat_transportasi">Transportasi</string>
+    <string name="cat_belanja">Belanja</string>
+    <string name="cat_tagihan">Tagihan</string>
+    <string name="cat_kesehatan">Kesehatan</string>
+    <string name="cat_pendidikan">Pendidikan</string>
+    <string name="cat_hiburan">Hiburan</string>
+    <string name="cat_lainnya">Lainnya</string>
+
+    <string name="tts_welcome">Selamat datang di Cash Blow.</string>
+    <string name="tts_listening">Silakan bicara sekarang.</string>
+    <string name="tts_confirm_format">Saya akan mencatat %1$s sebesar %2$s dengan kategori %3$s. Apakah data sudah benar?</string>
+    <string name="tts_saved">Transaksi berhasil disimpan.</string>
+    <string name="tts_cancelled">Baik, transaksi dibatalkan.</string>
+    <string name="tts_deleted">Transaksi berhasil dihapus.</string>
+    <string name="tts_not_understood">Maaf, saya tidak memahami perintah tersebut.</string>
+    <string name="tts_no_transactions">Belum ada transaksi yang dapat ditampilkan.</string>
+    <string name="tts_balance_format">Saldo Anda saat ini sebesar %s.</string>
+    <string name="tts_reminder">Jangan lupa mencatat transaksi hari ini.</string>
+    <string name="tts_receipt_format">Saya menemukan total belanja sebesar %1$s. Kategori yang disarankan adalah %2$s. Apakah ingin menyimpan transaksi ini?</string>
+
+    <string name="cd_fab_mic">Catat transaksi dengan suara</string>
+    <string name="cd_scan_receipt">Scan struk belanja</string>
+    <string name="cd_delete_transaction">Hapus transaksi</string>
+</resources>
